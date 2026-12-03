@@ -1,0 +1,15 @@
+C:\Users\monde\source\repos\Homework-8\Homework-8\bin\Debug\net10.0\Homework-8.exe
+C:\Users\monde\source\repos\Homework-8\Homework-8\bin\Debug\net10.0\Homework-8.deps.json
+C:\Users\monde\source\repos\Homework-8\Homework-8\bin\Debug\net10.0\Homework-8.runtimeconfig.json
+C:\Users\monde\source\repos\Homework-8\Homework-8\bin\Debug\net10.0\Homework-8.dll
+C:\Users\monde\source\repos\Homework-8\Homework-8\bin\Debug\net10.0\Homework-8.pdb
+C:\Users\monde\source\repos\Homework-8\Homework-8\obj\Debug\net10.0\Homework-8.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\monde\source\repos\Homework-8\Homework-8\obj\Debug\net10.0\Homework-8.AssemblyInfoInputs.cache
+C:\Users\monde\source\repos\Homework-8\Homework-8\obj\Debug\net10.0\Homework-8.AssemblyInfo.cs
+C:\Users\monde\source\repos\Homework-8\Homework-8\obj\Debug\net10.0\Homework-8.csproj.CoreCompileInputs.cache
+C:\Users\monde\source\repos\Homework-8\Homework-8\obj\Debug\net10.0\Homework-8.dll
+C:\Users\monde\source\repos\Homework-8\Homework-8\obj\Debug\net10.0\refint\Homework-8.dll
+C:\Users\monde\source\repos\Homework-8\Homework-8\obj\Debug\net10.0\Homework-8.pdb
+C:\Users\monde\source\repos\Homework-8\Homework-8\obj\Debug\net10.0\Homework-8.genruntimeconfig.cache
+C:\Users\monde\source\repos\Homework-8\Homework-8\obj\Debug\net10.0\ref\Homework-8.dll
+C:\Users\monde\source\repos\Homework-8\Homework-8\obj\Debug\net10.0\Homework-8.csproj.Up2Date
